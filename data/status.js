@@ -1,6 +1,6 @@
 window.__TSE_STATUS__={
-  "syncedAt": "2026-12-23T13:47:46.761Z",
-  "generatedAt": "23/12/2026 08:30:17",
+  "syncedAt": "2026-12-23T22:55:38.723Z",
+  "generatedAt": "23/12/2026 19:31:16",
   "source": "Tribunal Superior Eleitoral — Portal de Dados Abertos",
   "sourceUrl": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2026.zip",
   "totalCandidates": 20065,
